@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12 08:55:08",
+        "generated_at": "2026-12-13 07:00:11",
         "live_fx_rate": 19.812999725341797
     },
     "system_status": {
@@ -3885,6 +3885,17 @@
         },
         {
             "Date": "2026-12-12",
+            "TIIE Fondeo": 6.4745,
+            "TIIE 28d": 6.25,
+            "Cetes 28d": 6.2,
+            "Cetes 364d": 6.88,
+            "FED Rate (Proxy 13W)": 4.244999885559082,
+            "Liquidity Spread": -0.22449999999999992,
+            "Yield Curve Slope": 0.6799999999999997,
+            "Carry Spread (bp)": 200.5000114440918
+        },
+        {
+            "Date": "2026-12-13",
             "TIIE Fondeo": 6.4745,
             "TIIE 28d": 6.25,
             "Cetes 28d": 6.2,
@@ -12427,18 +12438,22 @@
             "UDI Velocity (%)": 0.005945663317796779,
             "Inflation YoY": 5.1490514905149,
             "Real Rate Ex-Post": 1.0509485094851003
+        },
+        {
+            "Date": "2026-12-13",
+            "UDI": 8.982403,
+            "Bono M 10y": 19.9802,
+            "Udibono 10y": 6.54,
+            "Cetes 28d": 6.2,
+            "INPC": 3.88,
+            "Breakeven Inflation": 13.4402,
+            "UDI Velocity (%)": 0.005934176290667281,
+            "Inflation YoY": 5.1490514905149,
+            "Real Rate Ex-Post": 1.0509485094851003
         }
     ],
     "risk": [],
     "economy": [
-        {
-            "Date": "2024-12-12",
-            "M1": 10.25,
-            "IPC Index": null,
-            "M1 Normalized": 100.0,
-            "IPC Normalized": null,
-            "Divergence": null
-        },
         {
             "Date": "2024-12-13",
             "M1": 10.25,
@@ -18265,6 +18280,14 @@
         },
         {
             "Date": "2026-12-12",
+            "M1": 6.25,
+            "IPC Index": 69131.9296875,
+            "M1 Normalized": 60.97560975609756,
+            "IPC Normalized": 133.92534773512077,
+            "Divergence": -72.94973797902321
+        },
+        {
+            "Date": "2026-12-13",
             "M1": 6.25,
             "IPC Index": 69131.9296875,
             "M1 Normalized": 60.97560975609756,
