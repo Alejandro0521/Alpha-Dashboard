@@ -1,13 +1,13 @@
 {
     "metadata": {
-        "generated_at": "2026-12-25 01:11:06",
-        "live_fx_rate": 19.8391
+        "generated_at": "2026-12-25 20:28:18",
+        "live_fx_rate": 19.8523
     },
     "system_status": {
         "status": "🔴 RIESGO ALTO",
         "action": "SHORT MXN (COMPRA USD)",
         "probability": "75%",
-        "stop_loss": "$19.62",
+        "stop_loss": "$19.65",
         "reason": "Compresión de Spread (191pbs) o Pánico (Z=0.7)"
     },
     "carry_trade": [
@@ -13198,7 +13198,7 @@
             "Lower_Band": 17.028142166136153,
             "Log_Ret": -0.014495869133254007,
             "Volatility_30d": 9.107209709896571,
-            "Vol_Z_Score": -0.07410044459483374,
+            "Vol_Z_Score": -0.07400787331283991,
             "Band_Width": 0.05029223202319293,
             "Reservas Internacionales": null
         },
@@ -13214,7 +13214,7 @@
             "Lower_Band": 17.0314077900722,
             "Log_Ret": -0.002489813502007639,
             "Volatility_30d": 9.111716369821183,
-            "Vol_Z_Score": -0.07259605309657059,
+            "Vol_Z_Score": -0.07250337582083757,
             "Band_Width": 0.046001346004775595,
             "Reservas Internacionales": null
         },
@@ -13230,7 +13230,7 @@
             "Lower_Band": 17.02993269878809,
             "Log_Ret": -0.0014478964001732547,
             "Volatility_30d": 8.959769630686724,
-            "Vol_Z_Score": -0.12331818131714414,
+            "Vol_Z_Score": -0.12322907773086349,
             "Band_Width": 0.042579095346986534,
             "Reservas Internacionales": null
         },
@@ -13246,7 +13246,7 @@
             "Lower_Band": 17.037044494729887,
             "Log_Ret": 0.000530532336326826,
             "Volatility_30d": 8.962805121793542,
-            "Vol_Z_Score": -0.12230488830401677,
+            "Vol_Z_Score": -0.12221571332494012,
             "Band_Width": 0.03842209696973994,
             "Reservas Internacionales": null
         },
@@ -13262,7 +13262,7 @@
             "Lower_Band": 17.035223221753633,
             "Log_Ret": 0.0008128405742028614,
             "Volatility_30d": 8.9724831208516,
-            "Vol_Z_Score": -0.11907422529711281,
+            "Vol_Z_Score": -0.11898482269773084,
             "Band_Width": 0.03610892485649964,
             "Reservas Internacionales": null
         },
@@ -13278,7 +13278,7 @@
             "Lower_Band": 17.03135531946042,
             "Log_Ret": -0.0026705474640474885,
             "Volatility_30d": 8.945770964954045,
-            "Vol_Z_Score": -0.1279911484519081,
+            "Vol_Z_Score": -0.12790237410523048,
             "Band_Width": 0.03388282357774262,
             "Reservas Internacionales": null
         },
@@ -13294,7 +13294,7 @@
             "Lower_Band": 17.028131192333245,
             "Log_Ret": 0.00029359845566081746,
             "Volatility_30d": 8.946432326852468,
-            "Vol_Z_Score": -0.12777037581010536,
+            "Vol_Z_Score": -0.1276815859086218,
             "Band_Width": 0.031920844938719495,
             "Reservas Internacionales": null
         },
@@ -13310,7 +13310,7 @@
             "Lower_Band": 17.028108546633604,
             "Log_Ret": -0.0027854294103465036,
             "Volatility_30d": 8.816389828637941,
-            "Vol_Z_Score": -0.1711805358841827,
+            "Vol_Z_Score": -0.1710948044985112,
             "Band_Width": 0.029226576341407153,
             "Reservas Internacionales": null
         },
@@ -13326,7 +13326,7 @@
             "Lower_Band": 17.031364114207967,
             "Log_Ret": 0.005252382331525725,
             "Volatility_30d": 9.033951854749246,
-            "Vol_Z_Score": -0.0985550287676385,
+            "Vol_Z_Score": -0.09846418046322046,
             "Band_Width": 0.027286112948116,
             "Reservas Internacionales": null
         },
@@ -13342,7 +13342,7 @@
             "Lower_Band": 17.040667036318332,
             "Log_Ret": 0.002795837420739382,
             "Volatility_30d": 9.116863366492442,
-            "Vol_Z_Score": -0.07087790747134956,
+            "Vol_Z_Score": -0.07078510914156945,
             "Band_Width": 0.024999738786975347,
             "Reservas Internacionales": null
         },
@@ -13358,7 +13358,7 @@
             "Lower_Band": 17.02306001696088,
             "Log_Ret": -0.009224290764235935,
             "Volatility_30d": 9.375321822246804,
-            "Vol_Z_Score": 0.01539944870714255,
+            "Vol_Z_Score": 0.015498325813357533,
             "Band_Width": 0.025483090750672805,
             "Reservas Internacionales": null
         },
@@ -13374,7 +13374,7 @@
             "Lower_Band": 17.02452087292756,
             "Log_Ret": 0.009388300597236266,
             "Volatility_30d": 9.883821928288485,
-            "Vol_Z_Score": 0.1851445036240346,
+            "Vol_Z_Score": 0.18525534032527505,
             "Band_Width": 0.024764697363000222,
             "Reservas Internacionales": null
         },
@@ -13390,7 +13390,7 @@
             "Lower_Band": 17.026438345490277,
             "Log_Ret": -0.004684298614846387,
             "Volatility_30d": 9.880703528341328,
-            "Vol_Z_Score": 0.18410353438136623,
+            "Vol_Z_Score": 0.18421429773984815,
             "Band_Width": 0.024636189886658572,
             "Reservas Internacionales": null
         },
@@ -13406,7 +13406,7 @@
             "Lower_Band": 17.027465718723164,
             "Log_Ret": -0.0012447384362713277,
             "Volatility_30d": 9.876929806703284,
-            "Vol_Z_Score": 0.1828438088098668,
+            "Vol_Z_Score": 0.18295448341284604,
             "Band_Width": 0.024560710321155952,
             "Reservas Internacionales": null
         },
@@ -13422,7 +13422,7 @@
             "Lower_Band": 17.025808014525527,
             "Log_Ret": 0.00264083590387217,
             "Volatility_30d": 9.753501683504362,
-            "Vol_Z_Score": 0.1416416275285663,
+            "Vol_Z_Score": 0.14174939918157428,
             "Band_Width": 0.02462538088743416,
             "Reservas Internacionales": null
         },
@@ -13438,7 +13438,7 @@
             "Lower_Band": 17.04321057909037,
             "Log_Ret": 0.006610675011995682,
             "Volatility_30d": 9.98993749072606,
-            "Vol_Z_Score": 0.22056748930189107,
+            "Vol_Z_Score": 0.22068082177282278,
             "Band_Width": 0.0217462137449208,
             "Reservas Internacionales": null
         },
@@ -13454,7 +13454,7 @@
             "Lower_Band": 17.048779438329355,
             "Log_Ret": -0.0007931247369094582,
             "Volatility_30d": 9.960892471789172,
-            "Vol_Z_Score": 0.21087182104946395,
+            "Vol_Z_Score": 0.21098447040025495,
             "Band_Width": 0.02068611300445517,
             "Reservas Internacionales": null
         },
@@ -13470,7 +13470,7 @@
             "Lower_Band": 16.98167923709144,
             "Log_Ret": 0.021021990707210225,
             "Volatility_30d": 11.756480077523126,
-            "Vol_Z_Score": 0.8102662225885202,
+            "Vol_Z_Score": 0.8104211030034589,
             "Band_Width": 0.030947833325452274,
             "Reservas Internacionales": null
         },
@@ -13486,7 +13486,7 @@
             "Lower_Band": 16.95501491685544,
             "Log_Ret": -0.004413031397846995,
             "Volatility_30d": 11.681707387616882,
-            "Vol_Z_Score": 0.7853059635765415,
+            "Vol_Z_Score": 0.7854590853859664,
             "Band_Width": 0.035569585181719515,
             "Reservas Internacionales": null
         },
@@ -13502,7 +13502,7 @@
             "Lower_Band": 16.922091546471965,
             "Log_Ret": 0.006207068572669452,
             "Volatility_30d": 11.80471220750606,
-            "Vol_Z_Score": 0.8263668397868987,
+            "Vol_Z_Score": 0.8265228545904737,
             "Band_Width": 0.0405136054800702,
             "Reservas Internacionales": null
         },
@@ -13518,7 +13518,7 @@
             "Lower_Band": 16.833822356640763,
             "Log_Ret": 0.01623234194836356,
             "Volatility_30d": 12.50800975845103,
-            "Vol_Z_Score": 1.0611382390248838,
+            "Vol_Z_Score": 1.0613107949339409,
             "Band_Width": 0.05490486264062758,
             "Reservas Internacionales": null
         },
@@ -13534,7 +13534,7 @@
             "Lower_Band": 16.832894574095285,
             "Log_Ret": -0.01790020820373174,
             "Volatility_30d": 13.669600411475843,
-            "Vol_Z_Score": 1.4488948330667402,
+            "Vol_Z_Score": 1.4490947088399044,
             "Band_Width": 0.0576172091934713,
             "Reservas Internacionales": null
         },
@@ -13550,7 +13550,7 @@
             "Lower_Band": 16.845633425146048,
             "Log_Ret": -0.004725584785398307,
             "Volatility_30d": 13.30956686914296,
-            "Vol_Z_Score": 1.32871017098093,
+            "Vol_Z_Score": 1.3289015789970362,
             "Band_Width": 0.05842060970803025,
             "Reservas Internacionales": null
         },
@@ -13566,7 +13566,7 @@
             "Lower_Band": 16.85024692473902,
             "Log_Ret": 0.008763163493675905,
             "Volatility_30d": 13.49653446435617,
-            "Vol_Z_Score": 1.3911227926108338,
+            "Vol_Z_Score": 1.3913185979843745,
             "Band_Width": 0.06097064683122113,
             "Reservas Internacionales": null
         },
@@ -13582,7 +13582,7 @@
             "Lower_Band": 16.85134882887916,
             "Log_Ret": 0.005042257242495172,
             "Volatility_30d": 13.511724076983977,
-            "Vol_Z_Score": 1.39619331589891,
+            "Vol_Z_Score": 1.3963894785223576,
             "Band_Width": 0.06433703447490008,
             "Reservas Internacionales": null
         },
@@ -13598,7 +13598,7 @@
             "Lower_Band": 16.86250625378775,
             "Log_Ret": 0.002915435590540391,
             "Volatility_30d": 12.972986171955911,
-            "Vol_Z_Score": 1.2163544246415217,
+            "Vol_Z_Score": 1.2165379164963843,
             "Band_Width": 0.06708112345345453,
             "Reservas Internacionales": null
         },
@@ -13614,7 +13614,7 @@
             "Lower_Band": 16.89507652976459,
             "Log_Ret": -0.011401327263013303,
             "Volatility_30d": 13.338946161608211,
-            "Vol_Z_Score": 1.338517424811718,
+            "Vol_Z_Score": 1.3387095238098632,
             "Band_Width": 0.06621518344698207,
             "Reservas Internacionales": null
         },
@@ -13630,7 +13630,7 @@
             "Lower_Band": 16.941851751922158,
             "Log_Ret": -0.0017329733112704645,
             "Volatility_30d": 13.1153080057218,
-            "Vol_Z_Score": 1.2638636133347554,
+            "Vol_Z_Score": 1.2640504525074947,
             "Band_Width": 0.06382309562531471,
             "Reservas Internacionales": null
         },
@@ -13646,7 +13646,7 @@
             "Lower_Band": 16.971289731527328,
             "Log_Ret": 0.01070097880070226,
             "Volatility_30d": 13.376382574523612,
-            "Vol_Z_Score": 1.351014267763596,
+            "Vol_Z_Score": 1.3512072472420642,
             "Band_Width": 0.06396767183379141,
             "Reservas Internacionales": null
         },
@@ -13662,7 +13662,7 @@
             "Lower_Band": 17.003853741458208,
             "Log_Ret": -0.005890760547830679,
             "Volatility_30d": 13.219119465134888,
-            "Vol_Z_Score": 1.2985174544445401,
+            "Vol_Z_Score": 1.2987067351959514,
             "Band_Width": 0.06291216769239866,
             "Reservas Internacionales": null
         },
@@ -13678,7 +13678,7 @@
             "Lower_Band": 17.064994859449307,
             "Log_Ret": 0.011239974315773078,
             "Volatility_30d": 12.789102751444176,
-            "Vol_Z_Score": 1.154971347347705,
+            "Vol_Z_Score": 1.1551505143829364,
             "Band_Width": 0.06058842480227116,
             "Reservas Internacionales": null
         },
@@ -13694,7 +13694,7 @@
             "Lower_Band": 17.110080116560543,
             "Log_Ret": -0.00867538116868615,
             "Volatility_30d": 13.070989290280572,
-            "Vol_Z_Score": 1.2490693533197912,
+            "Vol_Z_Score": 1.249255150144884,
             "Band_Width": 0.05835575875943849,
             "Reservas Internacionales": null
         },
@@ -13710,7 +13710,7 @@
             "Lower_Band": 17.18087442362948,
             "Log_Ret": -0.003072148215579795,
             "Volatility_30d": 13.106878682701312,
-            "Vol_Z_Score": 1.261049777345294,
+            "Vol_Z_Score": 1.2612364182657843,
             "Band_Width": 0.05336058110208915,
             "Reservas Internacionales": null
         },
@@ -13726,7 +13726,7 @@
             "Lower_Band": 17.270954853801268,
             "Log_Ret": 0.002711713398566368,
             "Volatility_30d": 13.114737615840033,
-            "Vol_Z_Score": 1.2636732085331548,
+            "Vol_Z_Score": 1.2638600342906914,
             "Band_Width": 0.04658320043385709,
             "Reservas Internacionales": null
         },
@@ -13742,7 +13742,7 @@
             "Lower_Band": 17.361908258128896,
             "Log_Ret": 0.00765793895776321,
             "Volatility_30d": 13.250437799342077,
-            "Vol_Z_Score": 1.3089719898453038,
+            "Vol_Z_Score": 1.309162007183767,
             "Band_Width": 0.04023595608332054,
             "Reservas Internacionales": null
         },
@@ -13758,7 +13758,7 @@
             "Lower_Band": 17.407594659865765,
             "Log_Ret": 0.012720018125531201,
             "Volatility_30d": 13.591851403241357,
-            "Vol_Z_Score": 1.4229410338134223,
+            "Vol_Z_Score": 1.4231390809799824,
             "Band_Width": 0.03964963644576892,
             "Reservas Internacionales": null
         },
@@ -13774,7 +13774,7 @@
             "Lower_Band": 17.480350191674354,
             "Log_Ret": -0.0001995516088294992,
             "Volatility_30d": 13.59752470815409,
-            "Vol_Z_Score": 1.424834869119512,
+            "Vol_Z_Score": 1.4250330497185504,
             "Band_Width": 0.036080495918203434,
             "Reservas Internacionales": null
         },
@@ -13790,7 +13790,7 @@
             "Lower_Band": 17.495140387616424,
             "Log_Ret": -0.01415851198291426,
             "Volatility_30d": 14.314241786150209,
-            "Vol_Z_Score": 1.6640859102084853,
+            "Vol_Z_Score": 1.6643009475316397,
             "Band_Width": 0.03559796916472136,
             "Reservas Internacionales": null
         },
@@ -13806,7 +13806,7 @@
             "Lower_Band": 17.523897019080415,
             "Log_Ret": -0.0034379311941809274,
             "Volatility_30d": 14.335720216281963,
-            "Vol_Z_Score": 1.6712557362496707,
+            "Vol_Z_Score": 1.6714712787316701,
             "Band_Width": 0.03363940564783585,
             "Reservas Internacionales": null
         },
@@ -13822,7 +13822,7 @@
             "Lower_Band": 17.536493047284736,
             "Log_Ret": 0.0013411745365355717,
             "Volatility_30d": 14.32757998822414,
-            "Vol_Z_Score": 1.6685384045474867,
+            "Vol_Z_Score": 1.6687537555765641,
             "Band_Width": 0.03302344423392412,
             "Reservas Internacionales": null
         },
@@ -13838,7 +13838,7 @@
             "Lower_Band": 17.539689749553013,
             "Log_Ret": 0.001862957662918732,
             "Volatility_30d": 13.988229720305279,
-            "Vol_Z_Score": 1.5552581334530544,
+            "Vol_Z_Score": 1.5554655031823685,
             "Band_Width": 0.032047379085324255,
             "Reservas Internacionales": null
         },
@@ -13854,7 +13854,7 @@
             "Lower_Band": 17.55188372605516,
             "Log_Ret": -0.006390436083147342,
             "Volatility_30d": 13.961640924365442,
-            "Vol_Z_Score": 1.5463823897248679,
+            "Vol_Z_Score": 1.5465891341028244,
             "Band_Width": 0.031195021753148925,
             "Reservas Internacionales": null
         },
@@ -13870,7 +13870,7 @@
             "Lower_Band": 17.532704399902496,
             "Log_Ret": -0.014308467602162372,
             "Volatility_30d": 14.565606766482222,
-            "Vol_Z_Score": 1.7479953566052253,
+            "Vol_Z_Score": 1.7482163058708409,
             "Band_Width": 0.032928903508763,
             "Reservas Internacionales": null
         },
@@ -13886,7 +13886,7 @@
             "Lower_Band": 17.473399442777303,
             "Log_Ret": -0.00387291482095877,
             "Volatility_30d": 14.61505658395558,
-            "Vol_Z_Score": 1.764502456373573,
+            "Vol_Z_Score": 1.7647245686670503,
             "Band_Width": 0.037941499973393814,
             "Reservas Internacionales": null
         },
@@ -13902,7 +13902,7 @@
             "Lower_Band": 17.397525507315912,
             "Log_Ret": -0.004319610977515496,
             "Volatility_30d": 14.667929933740023,
-            "Vol_Z_Score": 1.7821523831998707,
+            "Vol_Z_Score": 1.782375739040485,
             "Band_Width": 0.0439183228617575,
             "Reservas Internacionales": null
         },
@@ -13918,7 +13918,7 @@
             "Lower_Band": 17.34667224765221,
             "Log_Ret": 0.003407852224153106,
             "Volatility_30d": 14.577750030076963,
-            "Vol_Z_Score": 1.7520489623395583,
+            "Vol_Z_Score": 1.7522701972069135,
             "Band_Width": 0.04713360546164668,
             "Reservas Internacionales": null
         },
@@ -13934,7 +13934,7 @@
             "Lower_Band": 17.27373768599343,
             "Log_Ret": -0.008787538172948044,
             "Volatility_30d": 14.808233919643085,
-            "Vol_Z_Score": 1.8289879836436231,
+            "Vol_Z_Score": 1.829214639343632,
             "Band_Width": 0.05312203292718278,
             "Reservas Internacionales": null
         },
@@ -13950,7 +13950,7 @@
             "Lower_Band": 17.206024425976448,
             "Log_Ret": -0.001390025020119425,
             "Volatility_30d": 13.394227184068455,
-            "Vol_Z_Score": 1.3569710693279826,
+            "Vol_Z_Score": 1.3571644685001758,
             "Band_Width": 0.058571258037990424,
             "Reservas Internacionales": null
         },
@@ -13966,7 +13966,7 @@
             "Lower_Band": 17.13696945084406,
             "Log_Ret": -0.0006028746865656057,
             "Volatility_30d": 13.350262529831522,
-            "Vol_Z_Score": 1.3422950003180014,
+            "Vol_Z_Score": 1.3424873654698395,
             "Band_Width": 0.06308860786813149,
             "Reservas Internacionales": null
         },
@@ -13982,7 +13982,7 @@
             "Lower_Band": 17.07869000433528,
             "Log_Ret": 0.00033620386126088757,
             "Volatility_30d": 13.195044755202886,
-            "Vol_Z_Score": 1.2904809507920103,
+            "Vol_Z_Score": 1.2906696653217478,
             "Band_Width": 0.06700641067311784,
             "Reservas Internacionales": null
         },
@@ -13998,7 +13998,7 @@
             "Lower_Band": 17.050151807768188,
             "Log_Ret": 0.007099624289683587,
             "Volatility_30d": 12.408836790265768,
-            "Vol_Z_Score": 1.0280327967037008,
+            "Vol_Z_Score": 1.0282030201284125,
             "Band_Width": 0.06713924688052984,
             "Reservas Internacionales": null
         },
@@ -14014,7 +14014,7 @@
             "Lower_Band": 17.012503463805164,
             "Log_Ret": -0.0036041687533427025,
             "Volatility_30d": 11.383191558300517,
-            "Vol_Z_Score": 0.6856568479936346,
+            "Vol_Z_Score": 0.685802948902995,
             "Band_Width": 0.06881373744386876,
             "Reservas Internacionales": null
         },
@@ -14030,7 +14030,7 @@
             "Lower_Band": 16.980282391316326,
             "Log_Ret": 0.0006064062793831226,
             "Volatility_30d": 11.323768943670903,
-            "Vol_Z_Score": 0.6658206771378857,
+            "Vol_Z_Score": 0.6659653804656176,
             "Band_Width": 0.07023255238882942,
             "Reservas Internacionales": null
         },
@@ -14046,7 +14046,7 @@
             "Lower_Band": 16.95424856387388,
             "Log_Ret": 0.0011771734078973007,
             "Volatility_30d": 10.992267052596626,
-            "Vol_Z_Score": 0.5551603133800773,
+            "Vol_Z_Score": 0.5552972199968147,
             "Band_Width": 0.07079845549519743,
             "Reservas Internacionales": null
         },
@@ -14062,7 +14062,7 @@
             "Lower_Band": 16.946474186416676,
             "Log_Ret": 0.0042583033058251835,
             "Volatility_30d": 10.958558547443062,
-            "Vol_Z_Score": 0.5439079026323221,
+            "Vol_Z_Score": 0.5440440164467262,
             "Band_Width": 0.06894082337313037,
             "Reservas Internacionales": null
         },
@@ -14078,7 +14078,7 @@
             "Lower_Band": 16.97580759114723,
             "Log_Ret": -7.119392098931138e-05,
             "Volatility_30d": 10.904772853957898,
-            "Vol_Z_Score": 0.5259534216284698,
+            "Vol_Z_Score": 0.5260882704380005,
             "Band_Width": 0.06156843070970419,
             "Reservas Internacionales": null
         },
@@ -14094,7 +14094,7 @@
             "Lower_Band": 17.02246852027618,
             "Log_Ret": -0.002095918355099031,
             "Volatility_30d": 10.449581176117947,
-            "Vol_Z_Score": 0.3740035293184747,
+            "Vol_Z_Score": 0.37412767231288124,
             "Band_Width": 0.05199953670642311,
             "Reservas Internacionales": null
         },
@@ -14110,7 +14110,7 @@
             "Lower_Band": 17.03877983510017,
             "Log_Ret": 0.0004371994940446541,
             "Volatility_30d": 10.44775733316709,
-            "Vol_Z_Score": 0.3733947028537901,
+            "Vol_Z_Score": 0.373518802952585,
             "Band_Width": 0.04733981760022273,
             "Reservas Internacionales": null
         },
@@ -14126,7 +14126,7 @@
             "Lower_Band": 17.06039246795996,
             "Log_Ret": 0.008095041592515612,
             "Volatility_30d": 10.229779318769285,
-            "Vol_Z_Score": 0.30063033253211036,
+            "Vol_Z_Score": 0.30074930592838206,
             "Band_Width": 0.04319623801697818,
             "Reservas Internacionales": null
         },
@@ -14142,7 +14142,7 @@
             "Lower_Band": 17.09367174386728,
             "Log_Ret": -0.0037729629410951744,
             "Volatility_30d": 10.15267998104943,
-            "Vol_Z_Score": 0.27489340315919847,
+            "Vol_Z_Score": 0.27501056322869816,
             "Band_Width": 0.03719977236863927,
             "Reservas Internacionales": null
         },
@@ -14158,7 +14158,7 @@
             "Lower_Band": 17.154979291724967,
             "Log_Ret": -0.0007620324416669948,
             "Volatility_30d": 9.520123969095168,
-            "Vol_Z_Score": 0.06373660356084239,
+            "Vol_Z_Score": 0.06383888632030021,
             "Band_Width": 0.02770398581911201,
             "Reservas Internacionales": null
         },
@@ -14174,7 +14174,7 @@
             "Lower_Band": 17.20542400148727,
             "Log_Ret": 0.0041925566891121285,
             "Volatility_30d": 9.338824623854721,
-            "Vol_Z_Score": 0.003216129821327302,
+            "Vol_Z_Score": 0.0033141485369399064,
             "Band_Width": 0.02050134596078592,
             "Reservas Internacionales": null
         },
@@ -14190,7 +14190,7 @@
             "Lower_Band": 17.20661615176798,
             "Log_Ret": -0.010454026746184019,
             "Volatility_30d": 9.75158031748405,
-            "Vol_Z_Score": 0.14100024638280387,
+            "Vol_Z_Score": 0.1411079728465204,
             "Band_Width": 0.019359266336121977,
             "Reservas Internacionales": null
         },
@@ -14206,7 +14206,7 @@
             "Lower_Band": 17.192296013078195,
             "Log_Ret": -0.004839331074779875,
             "Volatility_30d": 9.764613593544274,
-            "Vol_Z_Score": 0.14535095178935956,
+            "Vol_Z_Score": 0.1454589847873357,
             "Band_Width": 0.019911320322293653,
             "Reservas Internacionales": null
         },
@@ -14222,7 +14222,7 @@
             "Lower_Band": 17.183274125263274,
             "Log_Ret": 0.0013611019635067453,
             "Volatility_30d": 9.44500194187047,
-            "Vol_Z_Score": 0.03865973044868695,
+            "Vol_Z_Score": 0.03876024638644223,
             "Band_Width": 0.020416318641136428,
             "Reservas Internacionales": null
         },
@@ -14238,7 +14238,7 @@
             "Lower_Band": 17.164319735360117,
             "Log_Ret": -0.003647247536357019,
             "Volatility_30d": 8.491087322841508,
-            "Vol_Z_Score": -0.2797714507236219,
+            "Vol_Z_Score": -0.2796933702433954,
             "Band_Width": 0.021369599354773894,
             "Reservas Internacionales": null
         },
@@ -14254,7 +14254,7 @@
             "Lower_Band": 17.149249689458358,
             "Log_Ret": -0.0013368993359673983,
             "Volatility_30d": 8.479416161129006,
-            "Vol_Z_Score": -0.28366746168270385,
+            "Vol_Z_Score": -0.28358965570068473,
             "Band_Width": 0.022614455469573774,
             "Reservas Internacionales": null
         },
@@ -14270,7 +14270,7 @@
             "Lower_Band": 17.145162223408885,
             "Log_Ret": 0.0021440716056246433,
             "Volatility_30d": 7.69284723739754,
-            "Vol_Z_Score": -0.5462361092962678,
+            "Vol_Z_Score": -0.5461768029087929,
             "Band_Width": 0.022940435455184316,
             "Reservas Internacionales": null
         },
@@ -14286,7 +14286,7 @@
             "Lower_Band": 17.13061873623687,
             "Log_Ret": -0.0035527530362970718,
             "Volatility_30d": 7.695761862876969,
-            "Vol_Z_Score": -0.5452631630644194,
+            "Vol_Z_Score": -0.5452037881268301,
             "Band_Width": 0.024183455376562746,
             "Reservas Internacionales": null
         },
@@ -14302,7 +14302,7 @@
             "Lower_Band": 17.127776128684438,
             "Log_Ret": 0.0036647841855018443,
             "Volatility_30d": 7.792593643891335,
-            "Vol_Z_Score": -0.5129392445623518,
+            "Vol_Z_Score": -0.5128775922036317,
             "Band_Width": 0.024403261448422402,
             "Reservas Internacionales": null
         },
@@ -14318,7 +14318,7 @@
             "Lower_Band": 17.126816980670302,
             "Log_Ret": 0.006448489502244047,
             "Volatility_30d": 8.056648732603554,
-            "Vol_Z_Score": -0.4247936473402613,
+            "Vol_Z_Score": -0.42472578457590343,
             "Band_Width": 0.02434070780475742,
             "Reservas Internacionales": null
         },
@@ -14334,7 +14334,7 @@
             "Lower_Band": 17.12327345424349,
             "Log_Ret": -0.0040012191363347025,
             "Volatility_30d": 7.947253946250672,
-            "Vol_Z_Score": -0.46131128774281693,
+            "Vol_Z_Score": -0.461245997873385,
             "Band_Width": 0.02453783105135257,
             "Reservas Internacionales": null
         },
@@ -14350,7 +14350,7 @@
             "Lower_Band": 17.125486440424645,
             "Log_Ret": 0.007506778129669659,
             "Volatility_30d": 7.2421853397104465,
-            "Vol_Z_Score": -0.6966738922248243,
+            "Vol_Z_Score": -0.6966251851149616,
             "Band_Width": 0.024752527392132455,
             "Reservas Internacionales": null
         },
@@ -14366,7 +14366,7 @@
             "Lower_Band": 17.123113079709476,
             "Log_Ret": -0.005647168586051241,
             "Volatility_30d": 7.33773652527669,
-            "Vol_Z_Score": -0.6647774559240094,
+            "Vol_Z_Score": -0.664726501511796,
             "Band_Width": 0.024821804136258282,
             "Reservas Internacionales": null
         },
@@ -14382,7 +14382,7 @@
             "Lower_Band": 17.11966062825143,
             "Log_Ret": -0.00041032593154263487,
             "Volatility_30d": 7.237119134066135,
-            "Vol_Z_Score": -0.6983650685787649,
+            "Vol_Z_Score": -0.6983164806227963,
             "Band_Width": 0.024553535125433387,
             "Reservas Internacionales": null
         },
@@ -14398,7 +14398,7 @@
             "Lower_Band": 17.11316669950247,
             "Log_Ret": -0.0022108499789472375,
             "Volatility_30d": 7.180668794233099,
-            "Vol_Z_Score": -0.7172090489854287,
+            "Vol_Z_Score": -0.7171617887050996,
             "Band_Width": 0.02442544913137318,
             "Reservas Internacionales": null
         },
@@ -14414,7 +14414,7 @@
             "Lower_Band": 17.109899952522216,
             "Log_Ret": 0.0018638928971232204,
             "Volatility_30d": 6.7404288515742445,
-            "Vol_Z_Score": -0.8641678251102681,
+            "Vol_Z_Score": -0.8641309189898805,
             "Band_Width": 0.024316192628884247,
             "Reservas Internacionales": null
         },
@@ -14430,7 +14430,7 @@
             "Lower_Band": 17.107437539905348,
             "Log_Ret": 0.00025443961136649017,
             "Volatility_30d": 6.727237456939084,
-            "Vol_Z_Score": -0.8685713128975298,
+            "Vol_Z_Score": -0.8685347170302489,
             "Band_Width": 0.024095733479252625,
             "Reservas Internacionales": null
         },
@@ -14446,7 +14446,7 @@
             "Lower_Band": 17.121840562222957,
             "Log_Ret": 0.00508062018600849,
             "Volatility_30d": 6.877017453700892,
-            "Vol_Z_Score": -0.8185724761741779,
+            "Vol_Z_Score": -0.8185323575778299,
             "Band_Width": 0.021622715740418068,
             "Reservas Internacionales": null
         },
@@ -14462,7 +14462,7 @@
             "Lower_Band": 17.128242037474212,
             "Log_Ret": -0.0043755420955294945,
             "Volatility_30d": 7.007464945661231,
-            "Vol_Z_Score": -0.7750271230395545,
+            "Vol_Z_Score": -0.7749839364022024,
             "Band_Width": 0.020015964358676183,
             "Reservas Internacionales": null
         },
@@ -14478,7 +14478,7 @@
             "Lower_Band": 17.135613890756506,
             "Log_Ret": 0.001974019575024289,
             "Volatility_30d": 6.7147829027120505,
-            "Vol_Z_Score": -0.8727288321706129,
+            "Vol_Z_Score": -0.8726925292264268,
             "Band_Width": 0.01856770015463146,
             "Reservas Internacionales": null
         },
@@ -14494,7 +14494,7 @@
             "Lower_Band": 17.16280879237421,
             "Log_Ret": 0.00060229546974415,
             "Volatility_30d": 6.631864389667552,
-            "Vol_Z_Score": -0.9004082906075631,
+            "Vol_Z_Score": -0.9003739378534051,
             "Band_Width": 0.014464826392384191,
             "Reservas Internacionales": null
         },
@@ -14510,7 +14510,7 @@
             "Lower_Band": 17.162920781641468,
             "Log_Ret": -0.003157119555237086,
             "Volatility_30d": 6.6954505875663095,
-            "Vol_Z_Score": -0.8791822524493798,
+            "Vol_Z_Score": -0.8791464041887961,
             "Band_Width": 0.014225300335839934,
             "Reservas Internacionales": null
         },
@@ -14526,7 +14526,7 @@
             "Lower_Band": 17.166229993132426,
             "Log_Ret": 0.001620207352234561,
             "Volatility_30d": 6.703689526201159,
-            "Vol_Z_Score": -0.8764319696580626,
+            "Vol_Z_Score": -0.876395927622948,
             "Band_Width": 0.014257698544567954,
             "Reservas Internacionales": null
         },
@@ -14542,7 +14542,7 @@
             "Lower_Band": 17.166244073681842,
             "Log_Ret": -0.0028088819205144824,
             "Volatility_30d": 6.623493141203859,
-            "Vol_Z_Score": -0.9032027404283385,
+            "Vol_Z_Score": -0.9031685845605535,
             "Band_Width": 0.0142572198313833,
             "Reservas Internacionales": null
         },
@@ -14558,7 +14558,7 @@
             "Lower_Band": 17.161622279077722,
             "Log_Ret": 0.010650494123226852,
             "Volatility_30d": 7.340622966247723,
-            "Vol_Z_Score": -0.6638139181089312,
+            "Vol_Z_Score": -0.6637628958094851,
             "Band_Width": 0.016215198893933924,
             "Reservas Internacionales": null
         },
@@ -14574,7 +14574,7 @@
             "Lower_Band": 17.16703914571733,
             "Log_Ret": 0.0002862355399473675,
             "Volatility_30d": 7.311274518602707,
-            "Vol_Z_Score": -0.6736108754704712,
+            "Vol_Z_Score": -0.6735605434276136,
             "Band_Width": 0.017171108188473817,
             "Reservas Internacionales": null
         },
@@ -14590,7 +14590,7 @@
             "Lower_Band": 17.17208466263995,
             "Log_Ret": -0.0007834382523901952,
             "Volatility_30d": 7.316006887196286,
-            "Vol_Z_Score": -0.6720311389920323,
+            "Vol_Z_Score": -0.6719806956469129,
             "Band_Width": 0.017879094430691925,
             "Reservas Internacionales": null
         },
@@ -14606,7 +14606,7 @@
             "Lower_Band": 17.198885590490104,
             "Log_Ret": -0.0018878180018544214,
             "Volatility_30d": 6.934057147442106,
-            "Vol_Z_Score": -0.7995317604860059,
+            "Vol_Z_Score": -0.799490300352794,
             "Band_Width": 0.016237850118534604,
             "Reservas Internacionales": null
         },
@@ -14622,7 +14622,7 @@
             "Lower_Band": 17.20217351261889,
             "Log_Ret": -0.010066511005863803,
             "Volatility_30d": 7.43749878278028,
-            "Vol_Z_Score": -0.63147529988239,
+            "Vol_Z_Score": -0.6314219991261261,
             "Band_Width": 0.01595118108891239,
             "Reservas Internacionales": null
         },
@@ -14638,7 +14638,7 @@
             "Lower_Band": 17.17298458663468,
             "Log_Ret": -0.0046674905584583,
             "Volatility_30d": 7.539014889048924,
-            "Vol_Z_Score": -0.5975876824978865,
+            "Vol_Z_Score": -0.5975319941481784,
             "Band_Width": 0.018314360251842292,
             "Reservas Internacionales": null
         },
@@ -14654,7 +14654,7 @@
             "Lower_Band": 17.163173476342777,
             "Log_Ret": 0.002699328005801843,
             "Volatility_30d": 7.469666178454546,
-            "Vol_Z_Score": -0.6207373348743471,
+            "Vol_Z_Score": -0.6206832775616524,
             "Band_Width": 0.01910392513614084,
             "Reservas Internacionales": null
         },
@@ -14670,7 +14670,7 @@
             "Lower_Band": 17.148649036558812,
             "Log_Ret": -0.00035964487866830066,
             "Volatility_30d": 6.8592880753314285,
-            "Vol_Z_Score": -0.8244908118229031,
+            "Vol_Z_Score": -0.8244511102101167,
             "Band_Width": 0.019658664630823337,
             "Reservas Internacionales": null
         },
@@ -14686,7 +14686,7 @@
             "Lower_Band": 17.148140909487452,
             "Log_Ret": 0.00528576348698595,
             "Volatility_30d": 6.898636914194702,
-            "Vol_Z_Score": -0.8113555720571619,
+            "Vol_Z_Score": -0.8113149449850258,
             "Band_Width": 0.019676756063849374,
             "Reservas Internacionales": null
         },
@@ -14702,7 +14702,7 @@
             "Lower_Band": 17.150551737333036,
             "Log_Ret": 0.0032920804822054914,
             "Volatility_30d": 6.952185002787327,
-            "Vol_Z_Score": -0.7934804071735096,
+            "Vol_Z_Score": -0.7934385206848142,
             "Band_Width": 0.019724451631846163,
             "Reservas Internacionales": null
         },
@@ -14718,7 +14718,7 @@
             "Lower_Band": 17.157136408177195,
             "Log_Ret": -0.0004345433798562307,
             "Volatility_30d": 6.861518475318655,
-            "Vol_Z_Score": -0.8237462704475521,
+            "Vol_Z_Score": -0.8237065163771945,
             "Band_Width": 0.019465539859471262,
             "Reservas Internacionales": null
         },
@@ -14734,7 +14734,7 @@
             "Lower_Band": 17.160725554271888,
             "Log_Ret": 0.0009621613114598081,
             "Volatility_30d": 6.847485811278921,
-            "Vol_Z_Score": -0.8284305867333379,
+            "Vol_Z_Score": -0.8283911627022017,
             "Band_Width": 0.019463885159970763,
             "Reservas Internacionales": null
         },
@@ -14750,7 +14750,7 @@
             "Lower_Band": 17.147067065959185,
             "Log_Ret": 0.010865780724856755,
             "Volatility_30d": 7.484908572795734,
-            "Vol_Z_Score": -0.6156491922490676,
+            "Vol_Z_Score": -0.6155947764450739,
             "Band_Width": 0.022509415693344352,
             "Reservas Internacionales": null
         },
@@ -14766,7 +14766,7 @@
             "Lower_Band": 17.12285994911342,
             "Log_Ret": 0.0038153199415494688,
             "Volatility_30d": 7.432145074724629,
-            "Vol_Z_Score": -0.6332624489057985,
+            "Vol_Z_Score": -0.6332092740653003,
             "Band_Width": 0.026646670548733858,
             "Reservas Internacionales": null
         },
@@ -14782,7 +14782,7 @@
             "Lower_Band": 17.123939682651237,
             "Log_Ret": -0.006308008645627872,
             "Volatility_30d": 7.664529980663751,
-            "Vol_Z_Score": -0.5556888394771712,
+            "Vol_Z_Score": -0.5556301990933387,
             "Band_Width": 0.027667845995101647,
             "Reservas Internacionales": null
         },
@@ -14798,7 +14798,7 @@
             "Lower_Band": 17.124288086932147,
             "Log_Ret": -0.00028554559366262677,
             "Volatility_30d": 7.45888694646614,
-            "Vol_Z_Score": -0.6243356061511756,
+            "Vol_Z_Score": -0.6242818023590755,
             "Band_Width": 0.028549622249153986,
             "Reservas Internacionales": null
         },
@@ -14814,7 +14814,7 @@
             "Lower_Band": 17.126506570932822,
             "Log_Ret": -0.0018812339673032125,
             "Volatility_30d": 7.377222994812602,
-            "Vol_Z_Score": -0.6515962729503757,
+            "Vol_Z_Score": -0.6515443898418278,
             "Band_Width": 0.028969583797440027,
             "Reservas Internacionales": null
         },
@@ -14830,7 +14830,7 @@
             "Lower_Band": 17.134215104697773,
             "Log_Ret": 0.0011955262693544892,
             "Volatility_30d": 7.067887267968227,
-            "Vol_Z_Score": -0.7548572345845725,
+            "Vol_Z_Score": -0.7548126268531111,
             "Band_Width": 0.02918617333709112,
             "Reservas Internacionales": null
         },
@@ -14846,7 +14846,7 @@
             "Lower_Band": 17.136936789419273,
             "Log_Ret": 0.003506643891318191,
             "Volatility_30d": 6.909112108068414,
-            "Vol_Z_Score": -0.8078587933186092,
+            "Vol_Z_Score": -0.8078179198766591,
             "Band_Width": 0.030164879248934837,
             "Reservas Internacionales": null
         },
@@ -14862,7 +14862,7 @@
             "Lower_Band": 17.151257233878326,
             "Log_Ret": -0.004456140230010728,
             "Volatility_30d": 7.052296599901618,
-            "Vol_Z_Score": -0.7600616362665273,
+            "Vol_Z_Score": -0.7600173952175386,
             "Band_Width": 0.02964328776114424,
             "Reservas Internacionales": null
         },
@@ -14878,7 +14878,7 @@
             "Lower_Band": 17.15127221547793,
             "Log_Ret": 2.182759387747951e-05,
             "Volatility_30d": 7.011625485894305,
-            "Vol_Z_Score": -0.7736382715487562,
+            "Vol_Z_Score": -0.7735949870581771,
             "Band_Width": 0.029720680187074917,
             "Reservas Internacionales": null
         },
@@ -14894,7 +14894,7 @@
             "Lower_Band": 17.14812683969279,
             "Log_Ret": -0.0054725499947814605,
             "Volatility_30d": 7.199931292903687,
-            "Vol_Z_Score": -0.710778934505949,
+            "Vol_Z_Score": -0.710731221184056,
             "Band_Width": 0.029593091636000574,
             "Reservas Internacionales": null
         },
@@ -14910,7 +14910,7 @@
             "Lower_Band": 17.146991615827574,
             "Log_Ret": 0.008187893804001442,
             "Volatility_30d": 7.565661290274199,
-            "Vol_Z_Score": -0.5886927092509173,
+            "Vol_Z_Score": -0.5886363941950123,
             "Band_Width": 0.03012066925366742,
             "Reservas Internacionales": null
         },
@@ -14926,7 +14926,7 @@
             "Lower_Band": 17.144870763849358,
             "Log_Ret": 0.0024963026091439616,
             "Volatility_30d": 7.4642144842462095,
-            "Vol_Z_Score": -0.6225571931630461,
+            "Vol_Z_Score": -0.6225032640706882,
             "Band_Width": 0.03119496423504852,
             "Reservas Internacionales": null
         },
@@ -14942,7 +14942,7 @@
             "Lower_Band": 17.166643147450124,
             "Log_Ret": -0.0016977298142251875,
             "Volatility_30d": 7.356450699976355,
-            "Vol_Z_Score": -0.6585303803101087,
+            "Vol_Z_Score": -0.6584789857525581,
             "Band_Width": 0.03034357811960403,
             "Reservas Internacionales": null
         },
@@ -14958,7 +14958,7 @@
             "Lower_Band": 17.21326059461289,
             "Log_Ret": -0.0021507455523180367,
             "Volatility_30d": 7.378802870295431,
-            "Vol_Z_Score": -0.6510688865301797,
+            "Vol_Z_Score": -0.6510169662639778,
             "Band_Width": 0.026886418710561768,
             "Reservas Internacionales": null
         },
@@ -14974,7 +14974,7 @@
             "Lower_Band": 17.254667198338915,
             "Log_Ret": 0.0010439968682809393,
             "Volatility_30d": 7.38147312699418,
-            "Vol_Z_Score": -0.6501775143070748,
+            "Vol_Z_Score": -0.650125531238155,
             "Band_Width": 0.023873519533305926,
             "Reservas Internacionales": null
         },
@@ -14990,7 +14990,7 @@
             "Lower_Band": 17.301894810567365,
             "Log_Ret": -0.005724528956626152,
             "Volatility_30d": 7.522633625957596,
-            "Vol_Z_Score": -0.6030559968010848,
+            "Vol_Z_Score": -0.6030006937281353,
             "Band_Width": 0.019668371080878218,
             "Reservas Internacionales": null
         },
@@ -15006,7 +15006,7 @@
             "Lower_Band": 17.318555594540086,
             "Log_Ret": -0.0028054744690156914,
             "Volatility_30d": 7.560896858276007,
-            "Vol_Z_Score": -0.5902831489805691,
+            "Vol_Z_Score": -0.5902269459810364,
             "Band_Width": 0.01817142367756013,
             "Reservas Internacionales": null
         },
@@ -15022,7 +15022,7 @@
             "Lower_Band": 17.328049388007152,
             "Log_Ret": 0.0021105687221442495,
             "Volatility_30d": 7.531716535192786,
-            "Vol_Z_Score": -0.6000239838110891,
+            "Vol_Z_Score": -0.5999684671139637,
             "Band_Width": 0.017379728111223992,
             "Reservas Internacionales": null
         },
@@ -15038,7 +15038,7 @@
             "Lower_Band": 17.349108091149013,
             "Log_Ret": 0.007655048519260593,
             "Volatility_30d": 7.215609690787843,
-            "Vol_Z_Score": -0.7055452472790742,
+            "Vol_Z_Score": -0.7054971652113596,
             "Band_Width": 0.01606698720564639,
             "Reservas Internacionales": null
         },
@@ -15054,7 +15054,7 @@
             "Lower_Band": 17.35965771471509,
             "Log_Ret": -0.007178289420366633,
             "Volatility_30d": 7.521052633128611,
-            "Vol_Z_Score": -0.6035837562083901,
+            "Vol_Z_Score": -0.6035284903193737,
             "Band_Width": 0.01515056946088351,
             "Reservas Internacionales": null
         },
@@ -15070,7 +15070,7 @@
             "Lower_Band": 17.349803471071475,
             "Log_Ret": -0.000666342759498208,
             "Volatility_30d": 7.520205501218551,
-            "Vol_Z_Score": -0.6038665417002446,
+            "Vol_Z_Score": -0.6038112957352251,
             "Band_Width": 0.015425226223146264,
             "Reservas Internacionales": null
         },
@@ -15086,7 +15086,7 @@
             "Lower_Band": 17.350146587280374,
             "Log_Ret": -0.0001436910979260765,
             "Volatility_30d": 7.501075400473763,
-            "Vol_Z_Score": -0.6102524597421644,
+            "Vol_Z_Score": -0.6101976637047949,
             "Band_Width": 0.014137757205233038,
             "Reservas Internacionales": null
         },
@@ -15102,7 +15102,7 @@
             "Lower_Band": 17.350098806461347,
             "Log_Ret": 0.00643409226232316,
             "Volatility_30d": 7.097891714249535,
-            "Vol_Z_Score": -0.7448412949195491,
+            "Vol_Z_Score": -0.7447959815028335,
             "Band_Width": 0.014162095523270975,
             "Reservas Internacionales": null
         },
@@ -15118,7 +15118,7 @@
             "Lower_Band": 17.346694105426717,
             "Log_Ret": -0.004292812824023621,
             "Volatility_30d": 7.074929807311404,
-            "Vol_Z_Score": -0.7525063280393062,
+            "Vol_Z_Score": -0.7524615546718547,
             "Band_Width": 0.014172778360603572,
             "Reservas Internacionales": null
         },
@@ -15134,7 +15134,7 @@
             "Lower_Band": 17.344526273453468,
             "Log_Ret": 0.00020637425283776773,
             "Volatility_30d": 7.045149143189899,
-            "Vol_Z_Score": -0.7624475658221593,
+            "Vol_Z_Score": -0.7624034928767496,
             "Band_Width": 0.014249312261006408,
             "Reservas Internacionales": null
         },
@@ -15150,7 +15150,7 @@
             "Lower_Band": 17.341462071762013,
             "Log_Ret": -0.0002866606412096885,
             "Volatility_30d": 7.044460357441857,
-            "Vol_Z_Score": -0.7626774929612852,
+            "Vol_Z_Score": -0.7626334362156726,
             "Band_Width": 0.014281276246049704,
             "Reservas Internacionales": null
         },
@@ -15166,7 +15166,7 @@
             "Lower_Band": 17.342637517443574,
             "Log_Ret": 0.00030393858815269865,
             "Volatility_30d": 6.893216338711533,
-            "Vol_Z_Score": -0.8131650424429876,
+            "Vol_Z_Score": -0.813124542859296,
             "Band_Width": 0.01350835324654376,
             "Reservas Internacionales": null
         },
@@ -15182,7 +15182,7 @@
             "Lower_Band": 17.32551433547498,
             "Log_Ret": -0.00560559635441336,
             "Volatility_30d": 7.035935042444919,
-            "Vol_Z_Score": -0.765523372529736,
+            "Vol_Z_Score": -0.765479516294042,
             "Band_Width": 0.014720996401937508,
             "Reservas Internacionales": null
         },
@@ -15198,7 +15198,7 @@
             "Lower_Band": 17.30073651357597,
             "Log_Ret": -0.0024175943148069907,
             "Volatility_30d": 7.069494935149584,
-            "Vol_Z_Score": -0.754320570873503,
+            "Vol_Z_Score": -0.7542759253307448,
             "Band_Width": 0.016571784275747226,
             "Reservas Internacionales": null
         },
@@ -15214,7 +15214,7 @@
             "Lower_Band": 17.291045474429826,
             "Log_Ret": 0.0013907372327051036,
             "Volatility_30d": 7.076102542097538,
-            "Vol_Z_Score": -0.752114851364454,
+            "Vol_Z_Score": -0.7520700504150355,
             "Band_Width": 0.017373110337051637,
             "Reservas Internacionales": null
         },
@@ -15230,7 +15230,7 @@
             "Lower_Band": 17.261180775478508,
             "Log_Ret": -0.004152492820445975,
             "Volatility_30d": 6.361661863307788,
-            "Vol_Z_Score": -0.9906059958404141,
+            "Vol_Z_Score": -0.9905779980756687,
             "Band_Width": 0.019268969042939364,
             "Reservas Internacionales": null
         },
@@ -15246,7 +15246,7 @@
             "Lower_Band": 17.23587594446997,
             "Log_Ret": -0.0013337671325153871,
             "Volatility_30d": 6.226702163844109,
-            "Vol_Z_Score": -1.0356575923392977,
+            "Vol_Z_Score": -1.035632768739771,
             "Band_Width": 0.020264434071637024,
             "Reservas Internacionales": null
         },
@@ -15262,7 +15262,7 @@
             "Lower_Band": 17.20655450775474,
             "Log_Ret": -0.0016186594651576012,
             "Volatility_30d": 6.0070017064589925,
-            "Vol_Z_Score": -1.1089969402784818,
+            "Vol_Z_Score": -1.108977283892228,
             "Band_Width": 0.02173459569304958,
             "Reservas Internacionales": null
         },
@@ -15278,7 +15278,7 @@
             "Lower_Band": 17.16309506068964,
             "Log_Ret": -0.0038279724991064743,
             "Volatility_30d": 6.078851520934914,
-            "Vol_Z_Score": -1.085012381457202,
+            "Vol_Z_Score": -1.0849910352095822,
             "Band_Width": 0.024675196413902194,
             "Reservas Internacionales": null
         },
@@ -15294,7 +15294,7 @@
             "Lower_Band": 17.12854027823066,
             "Log_Ret": -0.00029752495191026537,
             "Volatility_30d": 6.069551941231985,
-            "Vol_Z_Score": -1.0881167223385944,
+            "Vol_Z_Score": -1.0880955948111006,
             "Band_Width": 0.026463121096233926,
             "Reservas Internacionales": null
         },
@@ -15310,7 +15310,7 @@
             "Lower_Band": 17.08045433786259,
             "Log_Ret": -0.0035257182562796097,
             "Volatility_30d": 6.098809252207596,
-            "Vol_Z_Score": -1.0783501877808443,
+            "Vol_Z_Score": -1.0783283721402377,
             "Band_Width": 0.0300413260131057,
             "Reservas Internacionales": null
         },
@@ -15326,7 +15326,7 @@
             "Lower_Band": 17.036591373312504,
             "Log_Ret": -0.0008261550965775671,
             "Volatility_30d": 5.9600351299936,
-            "Vol_Z_Score": -1.1246750965003862,
+            "Vol_Z_Score": -1.124656544737765,
             "Band_Width": 0.033336102183152146,
             "Reservas Internacionales": null
         },
@@ -15342,7 +15342,7 @@
             "Lower_Band": 16.992092727722103,
             "Log_Ret": -0.0016955755169491802,
             "Volatility_30d": 5.8721462784262775,
-            "Vol_Z_Score": -1.1540137293907693,
+            "Vol_Z_Score": -1.1539972447173374,
             "Band_Width": 0.03633816043692151,
             "Reservas Internacionales": null
         },
@@ -15358,7 +15358,7 @@
             "Lower_Band": 16.961261858085546,
             "Log_Ret": -0.0006426345908144458,
             "Volatility_30d": 5.866608069591293,
-            "Vol_Z_Score": -1.1558624675752183,
+            "Vol_Z_Score": -1.1558461131568918,
             "Band_Width": 0.03694399076772053,
             "Reservas Internacionales": null
         },
@@ -15374,7 +15374,7 @@
             "Lower_Band": 16.929964474714772,
             "Log_Ret": 0.0006426345908144008,
             "Volatility_30d": 5.71683359092348,
-            "Vol_Z_Score": -1.2058594622750243,
+            "Vol_Z_Score": -1.205846630455983,
             "Band_Width": 0.03838108044408316,
             "Reservas Internacionales": null
         },
@@ -15390,7 +15390,7 @@
             "Lower_Band": 16.908229151881276,
             "Log_Ret": 0.0017500253027160988,
             "Volatility_30d": 5.122603944102117,
-            "Vol_Z_Score": -1.4042223393609723,
+            "Vol_Z_Score": -1.4042234834405465,
             "Band_Width": 0.03894782156876245,
             "Reservas Internacionales": null
         },
@@ -15406,7 +15406,7 @@
             "Lower_Band": 16.87006762052315,
             "Log_Ret": -0.006399718558336656,
             "Volatility_30d": 5.257875986824303,
-            "Vol_Z_Score": -1.3590664779407282,
+            "Vol_Z_Score": -1.3590644405089716,
             "Band_Width": 0.04081810844908312,
             "Reservas Internacionales": null
         },
@@ -15422,7 +15422,7 @@
             "Lower_Band": 16.849227456023193,
             "Log_Ret": -0.00033041712761639554,
             "Volatility_30d": 5.261374726983499,
-            "Vol_Z_Score": -1.3578985453613512,
+            "Vol_Z_Score": -1.357896425641479,
             "Band_Width": 0.040007159740829794,
             "Reservas Internacionales": null
         },
@@ -15438,7 +15438,7 @@
             "Lower_Band": 16.821957455545242,
             "Log_Ret": -0.0017955682532731056,
             "Volatility_30d": 5.256486525853401,
-            "Vol_Z_Score": -1.359530301106168,
+            "Vol_Z_Score": -1.3595282963536384,
             "Band_Width": 0.04019744807192525,
             "Reservas Internacionales": null
         },
@@ -15454,7 +15454,7 @@
             "Lower_Band": 16.808955260941797,
             "Log_Ret": 0.0017247664578044337,
             "Volatility_30d": 5.284629050636293,
-            "Vol_Z_Score": -1.3501358991030727,
+            "Vol_Z_Score": -1.3501332324564836,
             "Band_Width": 0.038869994045409646,
             "Reservas Internacionales": null
         },
@@ -15470,7 +15470,7 @@
             "Lower_Band": 16.80367299379724,
             "Log_Ret": -4.1312743383063494e-05,
             "Volatility_30d": 5.107273397252701,
-            "Vol_Z_Score": -1.4093399086317382,
+            "Vol_Z_Score": -1.4093414132759017,
             "Band_Width": 0.0366613301993552,
             "Reservas Internacionales": null
         },
@@ -15486,7 +15486,7 @@
             "Lower_Band": 16.80956227199388,
             "Log_Ret": -2.9494065334623673e-05,
             "Volatility_30d": 5.081630561688151,
-            "Vol_Z_Score": -1.4178998764260666,
+            "Vol_Z_Score": -1.4179019841732088,
             "Band_Width": 0.0331057546971052,
             "Reservas Internacionales": null
         },
@@ -15502,7 +15502,7 @@
             "Lower_Band": 16.811439528063072,
             "Log_Ret": 0.001209106120485732,
             "Volatility_30d": 5.042875243444826,
-            "Vol_Z_Score": -1.4308369899986557,
+            "Vol_Z_Score": -1.430840009245925,
             "Band_Width": 0.030690667455921503,
             "Reservas Internacionales": null
         },
@@ -15518,7 +15518,7 @@
             "Lower_Band": 16.820706933199173,
             "Log_Ret": 0.003950691913442687,
             "Volatility_30d": 4.593640238571788,
-            "Vol_Z_Score": -1.5807984544442766,
+            "Vol_Z_Score": -1.580812039409558,
             "Band_Width": 0.028033882871110024,
             "Reservas Internacionales": null
         },
@@ -15534,7 +15534,7 @@
             "Lower_Band": 16.838922933924554,
             "Log_Ret": -0.0018653365115279751,
             "Volatility_30d": 4.213355256259542,
-            "Vol_Z_Score": -1.7077433546315148,
+            "Vol_Z_Score": -1.7077658836546807,
             "Band_Width": 0.023999412471309888,
             "Reservas Internacionales": null
         },
@@ -15550,7 +15550,7 @@
             "Lower_Band": 16.850567979575786,
             "Log_Ret": -0.000520201594052894,
             "Volatility_30d": 4.213989303712086,
-            "Vol_Z_Score": -1.7075316999664063,
+            "Vol_Z_Score": -1.7075542140771844,
             "Band_Width": 0.021094861302362496,
             "Reservas Internacionales": null
         },
@@ -15566,7 +15566,7 @@
             "Lower_Band": 16.864820681841625,
             "Log_Ret": -0.00016896941328945527,
             "Volatility_30d": 4.213652914329315,
-            "Vol_Z_Score": -1.7076439918490893,
+            "Vol_Z_Score": -1.707666513871529,
             "Band_Width": 0.017996529767704186,
             "Reservas Internacionales": null
         },
@@ -15582,7 +15582,7 @@
             "Lower_Band": 16.870255561552746,
             "Log_Ret": -0.004545477973435165,
             "Volatility_30d": 3.7514418707385087,
-            "Vol_Z_Score": -1.8619370550074363,
+            "Vol_Z_Score": -1.8619704479359624,
             "Band_Width": 0.015643906698547247,
             "Reservas Internacionales": null
         },
@@ -15598,7 +15598,7 @@
             "Lower_Band": 16.86376704724931,
             "Log_Ret": -0.0014588009899577014,
             "Volatility_30d": 3.63440858977723,
-            "Vol_Z_Score": -1.901004540869962,
+            "Vol_Z_Score": -1.9010406863458882,
             "Band_Width": 0.014930917241182824,
             "Reservas Internacionales": null
         },
@@ -15614,7 +15614,7 @@
             "Lower_Band": 16.872528638429543,
             "Log_Ret": 0.0036526990231118195,
             "Volatility_30d": 3.8695260212144795,
-            "Vol_Z_Score": -1.8225187729476975,
+            "Vol_Z_Score": -1.8225493886130493,
             "Band_Width": 0.012811857684049724,
             "Reservas Internacionales": null
         },
@@ -15630,7 +15630,7 @@
             "Lower_Band": 16.86894023215476,
             "Log_Ret": -0.0022152161479860434,
             "Volatility_30d": 3.880774058430404,
-            "Vol_Z_Score": -1.8187640073690097,
+            "Vol_Z_Score": -1.8187943584877697,
             "Band_Width": 0.01227932951685927,
             "Reservas Internacionales": null
         },
@@ -15646,7 +15646,7 @@
             "Lower_Band": 16.86247658072805,
             "Log_Ret": -0.0011484658421726187,
             "Volatility_30d": 3.860396845291166,
-            "Vol_Z_Score": -1.825566230460561,
+            "Vol_Z_Score": -1.8255970608382515,
             "Band_Width": 0.012054139820125506,
             "Reservas Internacionales": null
         },
@@ -15662,7 +15662,7 @@
             "Lower_Band": 16.864378443333813,
             "Log_Ret": 0.005582199475387113,
             "Volatility_30d": 4.074377937006754,
-            "Vol_Z_Score": -1.7541360936073318,
+            "Vol_Z_Score": -1.7541618912875467,
             "Band_Width": 0.011565845534521049,
             "Reservas Internacionales": null
         },
@@ -15678,7 +15678,7 @@
             "Lower_Band": 16.865617550296484,
             "Log_Ret": -0.0005500670367899424,
             "Volatility_30d": 4.041726774676917,
-            "Vol_Z_Score": -1.765035547269047,
+            "Vol_Z_Score": -1.7650621128835728,
             "Band_Width": 0.011164958390679677,
             "Reservas Internacionales": null
         },
@@ -15694,7 +15694,7 @@
             "Lower_Band": 16.849607282448037,
             "Log_Ret": 0.008517122633137461,
             "Volatility_30d": 4.807488962845268,
-            "Vol_Z_Score": -1.5094125038526878,
+            "Vol_Z_Score": -1.5094210592336905,
             "Band_Width": 0.01358465613596675,
             "Reservas Internacionales": null
         },
@@ -15710,7 +15710,7 @@
             "Lower_Band": 16.83411268765853,
             "Log_Ret": 0.0014941657188983445,
             "Volatility_30d": 4.701750815799473,
-            "Vol_Z_Score": -1.5447095025432398,
+            "Vol_Z_Score": -1.5447205448173669,
             "Band_Width": 0.015917561627558315,
             "Reservas Internacionales": null
         },
@@ -15726,7 +15726,7 @@
             "Lower_Band": 16.802623857847625,
             "Log_Ret": 0.005460249800635272,
             "Volatility_30d": 4.965625227270401,
-            "Vol_Z_Score": -1.4566242181271465,
+            "Vol_Z_Score": -1.456629054245048,
             "Band_Width": 0.021315431152607273,
             "Reservas Internacionales": null
         },
@@ -15742,7 +15742,7 @@
             "Lower_Band": 16.797652004103703,
             "Log_Ret": -0.004466933975641167,
             "Volatility_30d": 5.113519111712647,
-            "Vol_Z_Score": -1.4072549943290618,
+            "Vol_Z_Score": -1.4072563520780432,
             "Band_Width": 0.023169873022862057,
             "Reservas Internacionales": null
         },
@@ -15758,7 +15758,7 @@
             "Lower_Band": 16.791460260468668,
             "Log_Ret": 0.003725416185412881,
             "Volatility_30d": 5.100893852147293,
-            "Vol_Z_Score": -1.4114694976355475,
+            "Vol_Z_Score": -1.4114711523225034,
             "Band_Width": 0.025713732936416323,
             "Reservas Internacionales": null
         },
@@ -15774,7 +15774,7 @@
             "Lower_Band": 16.789112772347544,
             "Log_Ret": -0.0006696090878450764,
             "Volatility_30d": 5.105013681291966,
-            "Vol_Z_Score": -1.410094236124091,
+            "Vol_Z_Score": -1.4100957939153185,
             "Band_Width": 0.02756540670963948,
             "Reservas Internacionales": null
         },
@@ -15790,7 +15790,7 @@
             "Lower_Band": 16.782199663410545,
             "Log_Ret": 0.004036434955739989,
             "Volatility_30d": 5.101005734602342,
-            "Vol_Z_Score": -1.4114321495735689,
+            "Vol_Z_Score": -1.4114338016291217,
             "Band_Width": 0.03035662445338396,
             "Reservas Internacionales": null
         },
@@ -15806,7 +15806,7 @@
             "Lower_Band": 16.73335984809713,
             "Log_Ret": 0.014684266978101362,
             "Volatility_30d": 6.549002480545623,
-            "Vol_Z_Score": -0.9280688537958576,
+            "Vol_Z_Score": -0.92803644990044,
             "Band_Width": 0.03953028523629555,
             "Reservas Internacionales": null
         },
@@ -15822,7 +15822,7 @@
             "Lower_Band": 16.66341639218079,
             "Log_Ret": 0.01118946932288944,
             "Volatility_30d": 7.1384166940073195,
-            "Vol_Z_Score": -0.7313134414682713,
+            "Vol_Z_Score": -0.7312671749301295,
             "Band_Width": 0.05214739981980883,
             "Reservas Internacionales": null
         },
@@ -15838,7 +15838,7 @@
             "Lower_Band": 16.61790790853613,
             "Log_Ret": 0.0005624117550406417,
             "Volatility_30d": 7.117567379973694,
-            "Vol_Z_Score": -0.7382732590053147,
+            "Vol_Z_Score": -0.7382274828296124,
             "Band_Width": 0.061534501030631815,
             "Reservas Internacionales": null
         },
@@ -15854,7 +15854,7 @@
             "Lower_Band": 16.555618407525074,
             "Log_Ret": 0.012506724744629926,
             "Volatility_30d": 7.8053416264877855,
-            "Vol_Z_Score": -0.5086837744450325,
+            "Vol_Z_Score": -0.5086218222619714,
             "Band_Width": 0.07426544881406576,
             "Reservas Internacionales": null
         },
@@ -15870,7 +15870,7 @@
             "Lower_Band": 16.51250496878406,
             "Log_Ret": 0.003975416849256417,
             "Volatility_30d": 7.830842184037744,
-            "Vol_Z_Score": -0.5001713012118918,
+            "Vol_Z_Score": -0.5001087492721391,
             "Band_Width": 0.08514689301313728,
             "Reservas Internacionales": null
         },
@@ -15886,7 +15886,7 @@
             "Lower_Band": 16.490318164638158,
             "Log_Ret": 0.00185935925863843,
             "Volatility_30d": 7.428557328974781,
-            "Vol_Z_Score": -0.6344600929025255,
+            "Vol_Z_Score": -0.6344070024434967,
             "Band_Width": 0.09374355743510658,
             "Reservas Internacionales": null
         },
@@ -15902,7 +15902,7 @@
             "Lower_Band": 16.46552171432629,
             "Log_Ret": 0.01303291966969571,
             "Volatility_30d": 8.027265903652188,
-            "Vol_Z_Score": -0.434602081703802,
+            "Vol_Z_Score": -0.4345349100046588,
             "Band_Width": 0.10430278649404236,
             "Reservas Internacionales": null
         },
@@ -15918,7 +15918,7 @@
             "Lower_Band": 16.494439985305377,
             "Log_Ret": -0.008413454036734694,
             "Volatility_30d": 8.553330662924205,
-            "Vol_Z_Score": -0.25899367889031166,
+            "Vol_Z_Score": -0.25891413448681044,
             "Band_Width": 0.10791909402802354,
             "Reservas Internacionales": null
         },
@@ -15934,7 +15934,7 @@
             "Lower_Band": 16.539898976426805,
             "Log_Ret": -0.0054828150291979265,
             "Volatility_30d": 8.850434405686613,
-            "Vol_Z_Score": -0.1598159392359463,
+            "Vol_Z_Score": -0.15972940714374698,
             "Band_Width": 0.10874805311848819,
             "Reservas Internacionales": null
         },
@@ -15950,7 +15950,7 @@
             "Lower_Band": 16.611325694768755,
             "Log_Ret": -0.005129464865198985,
             "Volatility_30d": 9.07875791359821,
-            "Vol_Z_Score": -0.08359808612483106,
+            "Vol_Z_Score": -0.08350618401076353,
             "Band_Width": 0.10631560557557089,
             "Reservas Internacionales": null
         },
@@ -15966,7 +15966,7 @@
             "Lower_Band": 16.700078126655686,
             "Log_Ret": 0.0003066073265600323,
             "Volatility_30d": 9.072881221217747,
-            "Vol_Z_Score": -0.08555981525526628,
+            "Vol_Z_Score": -0.085468051357219,
             "Band_Width": 0.10206300970529568,
             "Reservas Internacionales": null
         },
@@ -15982,7 +15982,7 @@
             "Lower_Band": 16.772180659662403,
             "Log_Ret": 0.011725337614461867,
             "Volatility_30d": 9.498186405470229,
-            "Vol_Z_Score": 0.056413511789543916,
+            "Vol_Z_Score": 0.05651527859163284,
             "Band_Width": 0.10035492699336038,
             "Reservas Internacionales": null
         },
@@ -15998,7 +15998,7 @@
             "Lower_Band": 16.843370459854572,
             "Log_Ret": 0.01267094299826817,
             "Volatility_30d": 9.953548913861233,
-            "Vol_Z_Score": 0.20842042993085283,
+            "Vol_Z_Score": 0.20853290656589055,
             "Band_Width": 0.10005492054472383,
             "Reservas Internacionales": null
         },
@@ -16014,7 +16014,7 @@
             "Lower_Band": 16.918935430428938,
             "Log_Ret": -0.008562695361455075,
             "Volatility_30d": 10.394798405624313,
-            "Vol_Z_Score": 0.3557162088726079,
+            "Vol_Z_Score": 0.35583906341153193,
             "Band_Width": 0.09765097772742228,
             "Reservas Internacionales": null
         },
@@ -16030,7 +16030,7 @@
             "Lower_Band": 16.997729050495586,
             "Log_Ret": 0.006132299477678744,
             "Volatility_30d": 10.411849345934025,
-            "Vol_Z_Score": 0.3614080715976463,
+            "Vol_Z_Score": 0.3615313271637058,
             "Band_Width": 0.09536339049300782,
             "Reservas Internacionales": null
         },
@@ -16046,7 +16046,7 @@
             "Lower_Band": 17.06722856078494,
             "Log_Ret": 0.004875456695562244,
             "Volatility_30d": 10.397487438445431,
-            "Vol_Z_Score": 0.3566138488503991,
+            "Vol_Z_Score": 0.35673676663364334,
             "Band_Width": 0.09410763274535369,
             "Reservas Internacionales": null
         },
@@ -16062,7 +16062,7 @@
             "Lower_Band": 17.176872611848857,
             "Log_Ret": -0.0011868247529473017,
             "Volatility_30d": 10.236229380956148,
-            "Vol_Z_Score": 0.3027834612082264,
+            "Vol_Z_Score": 0.302902586305807,
             "Band_Width": 0.08868490660889564,
             "Reservas Internacionales": null
         },
@@ -16078,7 +16078,7 @@
             "Lower_Band": 17.294089508645833,
             "Log_Ret": -9.26733639004827e-05,
             "Volatility_30d": 10.193361218813928,
-            "Vol_Z_Score": 0.28847341790526415,
+            "Vol_Z_Score": 0.2885915347712778,
             "Band_Width": 0.08211129862005687,
             "Reservas Internacionales": null
         },
@@ -16094,7 +16094,7 @@
             "Lower_Band": 17.44473537516822,
             "Log_Ret": -0.0016527029226992504,
             "Volatility_30d": 10.276569977898097,
-            "Vol_Z_Score": 0.3162497648764699,
+            "Vol_Z_Score": 0.31636983875891167,
             "Band_Width": 0.07178614001712554,
             "Reservas Internacionales": null
         },
@@ -16110,7 +16110,7 @@
             "Lower_Band": 17.609418342605853,
             "Log_Ret": 0.0008031417304657446,
             "Volatility_30d": 10.186457665091186,
-            "Vol_Z_Score": 0.2861689068700345,
+            "Vol_Z_Score": 0.28628686136891035,
             "Band_Width": 0.05968934540052975,
             "Reservas Internacionales": null
         },
@@ -16126,7 +16126,7 @@
             "Lower_Band": 17.697965580876566,
             "Log_Ret": 0.013706262760265327,
             "Volatility_30d": 10.580761393922327,
-            "Vol_Z_Score": 0.4177934774633213,
+            "Vol_Z_Score": 0.41792070573197193,
             "Band_Width": 0.05602342764549316,
             "Reservas Internacionales": null
         },
@@ -16142,7 +16142,7 @@
             "Lower_Band": 17.748217357011722,
             "Log_Ret": 0.0022502957002613687,
             "Volatility_30d": 10.563860340093205,
-            "Vol_Z_Score": 0.41215164912092483,
+            "Vol_Z_Score": 0.4122784798876735,
             "Band_Width": 0.055747117285198156,
             "Reservas Internacionales": null
         },
@@ -16158,7 +16158,7 @@
             "Lower_Band": 17.816188856239204,
             "Log_Ret": -9.50623272839559e-05,
             "Volatility_30d": 10.550476179858217,
-            "Vol_Z_Score": 0.40768381325007386,
+            "Vol_Z_Score": 0.40781032922999305,
             "Band_Width": 0.05347384824432443,
             "Reservas Internacionales": null
         },
@@ -16174,7 +16174,7 @@
             "Lower_Band": 17.85998782608115,
             "Log_Ret": -0.00905849930303185,
             "Volatility_30d": 11.0090189423158,
-            "Vol_Z_Score": 0.5607523484781188,
+            "Vol_Z_Score": 0.5608896490885144,
             "Band_Width": 0.05176522017031811,
             "Reservas Internacionales": null
         },
@@ -16190,7 +16190,7 @@
             "Lower_Band": 17.887978160978648,
             "Log_Ret": 0.007349708888201187,
             "Volatility_30d": 11.0850852420005,
-            "Vol_Z_Score": 0.586144434072386,
+            "Vol_Z_Score": 0.5862835237131643,
             "Band_Width": 0.05212979867123189,
             "Reservas Internacionales": null
         },
@@ -16206,7 +16206,7 @@
             "Lower_Band": 17.922109669432945,
             "Log_Ret": -0.002960982832947801,
             "Volatility_30d": 11.182234140525239,
-            "Vol_Z_Score": 0.6185742112135643,
+            "Vol_Z_Score": 0.618715585733873,
             "Band_Width": 0.05135513345211691,
             "Reservas Internacionales": null
         },
@@ -16222,7 +16222,7 @@
             "Lower_Band": 17.90868933936385,
             "Log_Ret": 0.011755063038558385,
             "Volatility_30d": 11.280924804182,
-            "Vol_Z_Score": 0.6515186529612877,
+            "Vol_Z_Score": 0.65166234862245,
             "Band_Width": 0.0556564426694826,
             "Reservas Internacionales": null
         },
@@ -16238,7 +16238,7 @@
             "Lower_Band": 17.9299885697042,
             "Log_Ret": -0.0030972862273247618,
             "Volatility_30d": 11.42195833887059,
-            "Vol_Z_Score": 0.6985977878649015,
+            "Vol_Z_Score": 0.6987448005439754,
             "Band_Width": 0.0566823109949811,
             "Reservas Internacionales": null
         },
@@ -16254,7 +16254,7 @@
             "Lower_Band": 17.98704780367849,
             "Log_Ret": -0.011932852863820962,
             "Volatility_30d": 12.1698871519393,
-            "Vol_Z_Score": 0.9482677799452319,
+            "Vol_Z_Score": 0.9484323834283311,
             "Band_Width": 0.05318445841151457,
             "Reservas Internacionales": null
         },
@@ -16270,7 +16270,7 @@
             "Lower_Band": 18.069745325987046,
             "Log_Ret": 0.013193657307532098,
             "Volatility_30d": 12.552090673044905,
-            "Vol_Z_Score": 1.0758531175069561,
+            "Vol_Z_Score": 1.0760267101707368,
             "Band_Width": 0.04871279908098918,
             "Reservas Internacionales": null
         },
@@ -16286,7 +16286,7 @@
             "Lower_Band": 18.180921589571522,
             "Log_Ret": -0.011212359245104357,
             "Volatility_30d": 12.670378027552273,
-            "Vol_Z_Score": 1.1153392321572078,
+            "Vol_Z_Score": 1.1155156068633907,
             "Band_Width": 0.04005658699606945,
             "Reservas Internacionales": null
         },
@@ -16302,7 +16302,7 @@
             "Lower_Band": 18.239915109470306,
             "Log_Ret": 0.009263837432410311,
             "Volatility_30d": 12.560399397009556,
-            "Vol_Z_Score": 1.0786266957007695,
+            "Vol_Z_Score": 1.078800483780387,
             "Band_Width": 0.03684065203874453,
             "Reservas Internacionales": null
         },
@@ -16318,7 +16318,7 @@
             "Lower_Band": 18.258981862926234,
             "Log_Ret": -0.0076663718154432806,
             "Volatility_30d": 12.859579398444119,
-            "Vol_Z_Score": 1.1784975220195015,
+            "Vol_Z_Score": 1.178678346620084,
             "Band_Width": 0.03594501819040097,
             "Reservas Internacionales": null
         },
@@ -16334,7 +16334,7 @@
             "Lower_Band": 18.30925698335085,
             "Log_Ret": -0.005599499858186148,
             "Volatility_30d": 12.596701120845024,
-            "Vol_Z_Score": 1.0907447622120954,
+            "Vol_Z_Score": 1.0909194040848795,
             "Band_Width": 0.03197561206394356,
             "Reservas Internacionales": null
         },
@@ -16350,7 +16350,7 @@
             "Lower_Band": 18.341309694565442,
             "Log_Ret": 0.0035450731352978508,
             "Volatility_30d": 12.588557839507382,
-            "Vol_Z_Score": 1.0880264112787557,
+            "Vol_Z_Score": 1.088200861626807,
             "Band_Width": 0.02972318766808294,
             "Reservas Internacionales": null
         },
@@ -16366,7 +16366,7 @@
             "Lower_Band": 18.358675581678057,
             "Log_Ret": 0.0009823569133549162,
             "Volatility_30d": 12.585987173207084,
-            "Vol_Z_Score": 1.0871682838425316,
+            "Vol_Z_Score": 1.0873426737301672,
             "Band_Width": 0.028671827130522087,
             "Reservas Internacionales": null
         },
@@ -16382,7 +16382,7 @@
             "Lower_Band": 18.379779667133572,
             "Log_Ret": -0.0014233167440752758,
             "Volatility_30d": 12.069965988272614,
-            "Vol_Z_Score": 0.9149125786140231,
+            "Vol_Z_Score": 0.9150748320157011,
             "Band_Width": 0.027195854651202427,
             "Reservas Internacionales": null
         },
@@ -16398,7 +16398,7 @@
             "Lower_Band": 18.395162017178787,
             "Log_Ret": -0.0035116337766949654,
             "Volatility_30d": 11.836773930543348,
-            "Vol_Z_Score": 0.8370695296645061,
+            "Vol_Z_Score": 0.8372262985391594,
             "Band_Width": 0.025998942665274055,
             "Reservas Internacionales": null
         },
@@ -16414,7 +16414,7 @@
             "Lower_Band": 18.41776119836592,
             "Log_Ret": -0.00043353948591498776,
             "Volatility_30d": 11.698612468757563,
-            "Vol_Z_Score": 0.7909491362966751,
+            "Vol_Z_Score": 0.7911026557027216,
             "Band_Width": 0.02414713521179556,
             "Reservas Internacionales": null
         },
@@ -16430,7 +16430,7 @@
             "Lower_Band": 18.41533725860692,
             "Log_Ret": -0.005565762674673657,
             "Volatility_30d": 11.718596980408796,
-            "Vol_Z_Score": 0.7976202696699445,
+            "Vol_Z_Score": 0.7977742590988354,
             "Band_Width": 0.02435730991790289,
             "Reservas Internacionales": null
         },
@@ -16446,7 +16446,7 @@
             "Lower_Band": 18.405774424049163,
             "Log_Ret": 0.023409942478397117,
             "Volatility_30d": 13.420605092672549,
-            "Vol_Z_Score": 1.3657764156620256,
+            "Vol_Z_Score": 1.3659704352256419,
             "Band_Width": 0.026296382620491627,
             "Reservas Internacionales": null
         },
@@ -16462,7 +16462,7 @@
             "Lower_Band": 18.355992641065637,
             "Log_Ret": 0.012593263369596368,
             "Volatility_30d": 13.479806123493434,
-            "Vol_Z_Score": 1.3855386184785656,
+            "Vol_Z_Score": 1.385734030412302,
             "Band_Width": 0.0335815378997418,
             "Reservas Internacionales": null
         },
@@ -16478,7 +16478,7 @@
             "Lower_Band": 18.325036081321116,
             "Log_Ret": -0.0007199322537193068,
             "Volatility_30d": 13.078229785306853,
-            "Vol_Z_Score": 1.251486340477235,
+            "Vol_Z_Score": 1.251672307594108,
             "Band_Width": 0.03877485011298575,
             "Reservas Internacionales": null
         },
@@ -16494,7 +16494,7 @@
             "Lower_Band": 18.302548290334848,
             "Log_Ret": 0.005094829536549056,
             "Volatility_30d": 12.790934266711862,
-            "Vol_Z_Score": 1.15558273494822,
+            "Vol_Z_Score": 1.155761945059511,
             "Band_Width": 0.04444445480645111,
             "Reservas Internacionales": null
         },
@@ -16510,7 +16510,7 @@
             "Lower_Band": 18.229153729860194,
             "Log_Ret": 0.014070912507945555,
             "Volatility_30d": 13.233314579988933,
-            "Vol_Z_Score": 1.3032559992783028,
+            "Vol_Z_Score": 1.303445613889674,
             "Band_Width": 0.05622438663023165,
             "Reservas Internacionales": null
         },
@@ -16526,7 +16526,7 @@
             "Lower_Band": 18.161608169331025,
             "Log_Ret": 0.007735834752544154,
             "Volatility_30d": 13.31511366520698,
-            "Vol_Z_Score": 1.330561775712793,
+            "Vol_Z_Score": 1.3307533141859709,
             "Band_Width": 0.06839428945808974,
             "Reservas Internacionales": null
         },
@@ -16542,7 +16542,7 @@
             "Lower_Band": 18.088769452391432,
             "Log_Ret": 0.005404179235092467,
             "Volatility_30d": 13.315715755203634,
-            "Vol_Z_Score": 1.3307627624939808,
+            "Vol_Z_Score": 1.3309543151279275,
             "Band_Width": 0.08048247783884464,
             "Reservas Internacionales": null
         },
@@ -16558,7 +16558,7 @@
             "Lower_Band": 18.053225703651666,
             "Log_Ret": -0.0031935114441193455,
             "Volatility_30d": 13.392308800582434,
-            "Vol_Z_Score": 1.3563306837974443,
+            "Vol_Z_Score": 1.356524037850493,
             "Band_Width": 0.08854466011205087,
             "Reservas Internacionales": null
         },
@@ -16574,7 +16574,7 @@
             "Lower_Band": 18.05251569671074,
             "Log_Ret": 0.0020102239038883585,
             "Volatility_30d": 13.34508462490874,
-            "Vol_Z_Score": 1.3405665370492053,
+            "Vol_Z_Score": 1.340758780420054,
             "Band_Width": 0.09421188984683306,
             "Reservas Internacionales": null
         },
@@ -16590,7 +16590,7 @@
             "Lower_Band": 18.042242680875532,
             "Log_Ret": -0.0011185130278038302,
             "Volatility_30d": 13.374444083215167,
-            "Vol_Z_Score": 1.3503671699366762,
+            "Vol_Z_Score": 1.3505601038230775,
             "Band_Width": 0.0995091448233114,
             "Reservas Internacionales": null
         },
@@ -16606,7 +16606,7 @@
             "Lower_Band": 18.074473190973222,
             "Log_Ret": -0.004972297800220524,
             "Volatility_30d": 13.065155963685038,
-            "Vol_Z_Score": 1.2471221003466997,
+            "Vol_Z_Score": 1.2473077599757076,
             "Band_Width": 0.10087620409515835,
             "Reservas Internacionales": null
         },
@@ -16622,7 +16622,7 @@
             "Lower_Band": 18.083975442974328,
             "Log_Ret": 0.007304591938639853,
             "Volatility_30d": 13.170841870286774,
-            "Vol_Z_Score": 1.2824016603839645,
+            "Vol_Z_Score": 1.2825898056774352,
             "Band_Width": 0.10447068307745587,
             "Reservas Internacionales": null
         },
@@ -16638,7 +16638,7 @@
             "Lower_Band": 18.119919486700383,
             "Log_Ret": 0.0022666003832877563,
             "Volatility_30d": 13.160575007364542,
-            "Vol_Z_Score": 1.2789744256796802,
+            "Vol_Z_Score": 1.2791623295031467,
             "Band_Width": 0.106214342464093,
             "Reservas Internacionales": null
         },
@@ -16654,7 +16654,7 @@
             "Lower_Band": 18.181105511519974,
             "Log_Ret": 0.004228876900189947,
             "Volatility_30d": 12.76689846453001,
-            "Vol_Z_Score": 1.1475592192933473,
+            "Vol_Z_Score": 1.1477378640980496,
             "Band_Width": 0.10624375912826124,
             "Reservas Internacionales": null
         },
@@ -16670,7 +16670,7 @@
             "Lower_Band": 18.24426194934645,
             "Log_Ret": 0.0018830980413982639,
             "Volatility_30d": 12.674256558846803,
-            "Vol_Z_Score": 1.1166339447831537,
+            "Vol_Z_Score": 1.1168104107098948,
             "Band_Width": 0.1059286376346967,
             "Reservas Internacionales": null
         },
@@ -16686,7 +16686,7 @@
             "Lower_Band": 18.32610553140136,
             "Log_Ret": -0.005267218847243738,
             "Volatility_30d": 12.770661000102454,
-            "Vol_Z_Score": 1.1488152107863339,
+            "Vol_Z_Score": 1.1489939440834498,
             "Band_Width": 0.10307999905168265,
             "Reservas Internacionales": null
         },
@@ -16702,7 +16702,7 @@
             "Lower_Band": 18.415142410778035,
             "Log_Ret": 0.01180977192933653,
             "Volatility_30d": 12.774313805093469,
-            "Vol_Z_Score": 1.150034572545424,
+            "Vol_Z_Score": 1.150213391754161,
             "Band_Width": 0.10078615507499412,
             "Reservas Internacionales": null
         },
@@ -16718,7 +16718,7 @@
             "Lower_Band": 18.552207178217632,
             "Log_Ret": -0.008215334662798819,
             "Volatility_30d": 13.034192591133307,
-            "Vol_Z_Score": 1.2367860565351867,
+            "Vol_Z_Score": 1.2369709879256123,
             "Band_Width": 0.09309122403835456,
             "Reservas Internacionales": null
         },
@@ -16734,7 +16734,7 @@
             "Lower_Band": 18.721079347012335,
             "Log_Ret": -0.0019008971603463609,
             "Volatility_30d": 12.425899096939535,
-            "Vol_Z_Score": 1.0337284536936129,
+            "Vol_Z_Score": 1.0338990784127895,
             "Band_Width": 0.08204394641674874,
             "Reservas Internacionales": null
         },
@@ -16750,7 +16750,7 @@
             "Lower_Band": 18.9707544144979,
             "Log_Ret": 0.00576162012724576,
             "Volatility_30d": 12.031486463413978,
-            "Vol_Z_Score": 0.9020675290600519,
+            "Vol_Z_Score": 0.9022288774480857,
             "Band_Width": 0.06389119655176637,
             "Reservas Internacionales": null
         },
@@ -16766,7 +16766,7 @@
             "Lower_Band": 19.11208243307299,
             "Log_Ret": 0.003644331236925721,
             "Volatility_30d": 11.378871681222394,
-            "Vol_Z_Score": 0.6842148074450727,
+            "Vol_Z_Score": 0.6843608067537061,
             "Band_Width": 0.05509535482845521,
             "Reservas Internacionales": null
         },
@@ -16782,7 +16782,7 @@
             "Lower_Band": 19.211062121202666,
             "Log_Ret": -0.0030820338543264968,
             "Volatility_30d": 11.292184696075656,
-            "Vol_Z_Score": 0.6552773758113678,
+            "Vol_Z_Score": 0.6554213362979361,
             "Band_Width": 0.049160601473696164,
             "Reservas Internacionales": null
         },
@@ -16798,7 +16798,7 @@
             "Lower_Band": 19.32414578525602,
             "Log_Ret": 0.009282343662248319,
             "Volatility_30d": 11.102295827940962,
-            "Vol_Z_Score": 0.5918895889325425,
+            "Vol_Z_Score": 0.5920290833552186,
             "Band_Width": 0.04281107205914498,
             "Reservas Internacionales": null
         },
@@ -16814,7 +16814,7 @@
             "Lower_Band": 19.45158953376608,
             "Log_Ret": -0.008394343480647586,
             "Volatility_30d": 11.307865422974945,
-            "Vol_Z_Score": 0.6605118404988509,
+            "Vol_Z_Score": 0.6606561697860176,
             "Band_Width": 0.033725463772529954,
             "Reservas Internacionales": null
         },
@@ -16830,7 +16830,7 @@
             "Lower_Band": 19.510660935936645,
             "Log_Ret": 0.00010032888083333218,
             "Volatility_30d": 11.322702781723702,
-            "Vol_Z_Score": 0.6654647760945476,
+            "Vol_Z_Score": 0.6656094543468369,
             "Band_Width": 0.03023318549845315,
             "Reservas Internacionales": null
         },
@@ -16846,24 +16846,24 @@
             "Lower_Band": 19.54091962406322,
             "Log_Ret": -0.0015556073304064965,
             "Volatility_30d": 11.372659736552928,
-            "Vol_Z_Score": 0.6821411660111162,
+            "Vol_Z_Score": 0.6822870192188114,
             "Band_Width": 0.028750480112717736,
             "Reservas Internacionales": null
         },
         {
             "Date": "2026-12-25",
             "Open": 19.81599998474121,
-            "High": 19.824159622192383,
+            "High": 19.860000610351562,
             "Low": 19.81599998474121,
-            "Close": 19.81599998474121,
-            "SMA_20": 19.831587028503417,
-            "STD_20": 0.13956663507915995,
-            "Upper_Band": 20.110720298661736,
-            "Lower_Band": 19.5524537583451,
-            "Log_Ret": -0.004858002976431444,
-            "Volatility_30d": 11.511559372729607,
-            "Vol_Z_Score": 0.7285079731968243,
-            "Band_Width": 0.028150371400647644,
+            "Close": 19.8439998626709,
+            "SMA_20": 19.8329870223999,
+            "STD_20": 0.139542483585634,
+            "Upper_Band": 20.11207198957117,
+            "Lower_Band": 19.553902055228633,
+            "Log_Ret": -0.003446006875098279,
+            "Volatility_30d": 11.444184956855482,
+            "Vol_Z_Score": 0.70616490580449,
+            "Band_Width": 0.02814351331507075,
             "Reservas Internacionales": null
         }
     ],
@@ -22709,7 +22709,316 @@
             "Divergence": -81.00289959132851
         }
     ],
-    "us_stocks": [],
+    "us_stocks": [
+        {
+            "ticker": "AAPL",
+            "name": "Apple",
+            "price": 345.67,
+            "change": 3.24,
+            "change_pct": 0.95,
+            "rsi": 49.8,
+            "sma50": 345.58,
+            "sma200": 311.94,
+            "signal": "COMPRAR",
+            "date": "2026-12-24",
+            "price_history": [
+                354.88,
+                356.27,
+                352.78,
+                351.91,
+                352.45,
+                349.21,
+                342.56,
+                349.08,
+                354.07,
+                355.58,
+                358.54,
+                354.0,
+                351.19,
+                350.95,
+                346.85,
+                345.87,
+                349.46,
+                354.05,
+                352.27,
+                341.43,
+                338.65,
+                332.67,
+                327.68,
+                326.57,
+                328.73,
+                337.76,
+                342.01,
+                341.54,
+                342.43,
+                345.67
+            ]
+        },
+        {
+            "ticker": "MSFT",
+            "name": "Microsoft",
+            "price": 466.63,
+            "change": 6.42,
+            "change_pct": 1.4,
+            "rsi": 56.6,
+            "sma50": 495.15,
+            "sma200": 449.08,
+            "signal": "COMPRAR",
+            "date": "2026-12-24",
+            "price_history": [
+                521.99,
+                522.87,
+                516.99,
+                505.26,
+                507.31,
+                498.3,
+                484.52,
+                492.5,
+                496.13,
+                489.93,
+                492.85,
+                487.2,
+                475.46,
+                476.54,
+                467.11,
+                450.0,
+                458.57,
+                476.88,
+                457.89,
+                441.6,
+                439.91,
+                428.19,
+                422.28,
+                422.29,
+                439.2,
+                452.15,
+                458.76,
+                458.91,
+                460.21,
+                466.63
+            ]
+        },
+        {
+            "ticker": "GOOGL",
+            "name": "Alphabet",
+            "price": 292.91,
+            "change": 3.49,
+            "change_pct": 1.21,
+            "rsi": 56.5,
+            "sma50": 292.46,
+            "sma200": 333.46,
+            "signal": "VENDER",
+            "date": "2026-12-24",
+            "price_history": [
+                298.47,
+                295.54,
+                283.5,
+                279.98,
+                282.22,
+                272.45,
+                265.09,
+                281.88,
+                278.83,
+                272.89,
+                274.75,
+                294.93,
+                299.75,
+                291.41,
+                291.49,
+                285.17,
+                287.75,
+                284.55,
+                282.54,
+                271.98,
+                268.85,
+                266.59,
+                262.57,
+                266.0,
+                279.92,
+                282.49,
+                290.16,
+                289.92,
+                289.42,
+                292.91
+            ]
+        },
+        {
+            "ticker": "AMZN",
+            "name": "Amazon",
+            "price": 274.21,
+            "change": 0.97,
+            "change_pct": 0.35,
+            "rsi": 72.0,
+            "sma50": 257.7,
+            "sma200": 250.89,
+            "signal": "COMPRAR",
+            "date": "2026-12-24",
+            "price_history": [
+                267.44,
+                266.66,
+                257.75,
+                257.89,
+                267.74,
+                257.37,
+                246.82,
+                255.39,
+                252.29,
+                244.43,
+                254.12,
+                258.74,
+                262.48,
+                262.47,
+                258.78,
+                254.52,
+                255.26,
+                259.43,
+                257.55,
+                249.89,
+                252.39,
+                253.28,
+                250.87,
+                250.29,
+                259.43,
+                264.38,
+                269.62,
+                272.83,
+                273.24,
+                274.21
+            ]
+        },
+        {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "price": 141.83,
+            "change": 1.02,
+            "change_pct": 0.72,
+            "rsi": 52.3,
+            "sma50": 167.02,
+            "sma200": 197.56,
+            "signal": "VENDER",
+            "date": "2026-12-24",
+            "price_history": [
+                165.92,
+                162.59,
+                155.89,
+                155.21,
+                150.72,
+                145.75,
+                125.33,
+                164.79,
+                155.13,
+                149.06,
+                150.25,
+                152.31,
+                156.42,
+                151.72,
+                150.57,
+                138.81,
+                130.87,
+                129.86,
+                132.82,
+                125.57,
+                127.53,
+                123.62,
+                119.22,
+                123.28,
+                137.77,
+                141.22,
+                141.44,
+                134.93,
+                140.81,
+                141.83
+            ]
+        },
+        {
+            "ticker": "META",
+            "name": "Meta",
+            "price": 736.89,
+            "change": 6.67,
+            "change_pct": 0.91,
+            "rsi": 78.5,
+            "sma50": 648.5,
+            "sma200": 628.7,
+            "signal": "SOBRECOMPRA",
+            "date": "2026-12-24",
+            "price_history": [
+                623.13,
+                641.2,
+                625.93,
+                618.4,
+                615.91,
+                595.76,
+                560.41,
+                597.14,
+                589.37,
+                609.42,
+                628.48,
+                632.99,
+                647.48,
+                645.81,
+                627.03,
+                625.22,
+                650.1,
+                660.12,
+                650.67,
+                648.84,
+                686.82,
+                659.14,
+                657.72,
+                677.91,
+                703.8,
+                712.46,
+                722.49,
+                732.04,
+                730.22,
+                736.89
+            ]
+        },
+        {
+            "ticker": "TSLA",
+            "name": "Tesla",
+            "price": 393.52,
+            "change": -0.5,
+            "change_pct": -0.13,
+            "rsi": 42.8,
+            "sma50": 382.97,
+            "sma200": 378.92,
+            "signal": "MANTENER",
+            "date": "2026-12-24",
+            "price_history": [
+                397.45,
+                390.22,
+                379.74,
+                380.11,
+                383.72,
+                374.41,
+                345.82,
+                385.46,
+                384.68,
+                380.14,
+                400.0,
+                413.73,
+                424.46,
+                424.59,
+                424.76,
+                410.65,
+                368.12,
+                364.7,
+                349.02,
+                347.87,
+                349.17,
+                362.57,
+                366.18,
+                363.56,
+                376.03,
+                393.33,
+                391.54,
+                392.16,
+                394.02,
+                393.52
+            ]
+        }
+    ],
     "global_indicators": [
         {
             "ticker": "^VIX",
@@ -22720,7 +23029,6 @@
             "change_pct": -5.48,
             "date": "2026-12-24",
             "price_history": [
-                26.36,
                 28.29,
                 26.8,
                 23.81,
